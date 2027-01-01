@@ -1,0 +1,22 @@
+name = "kastamonu-nakliye"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = ".vercel/output/static"
+
+# Cloudflare Pages build command (set in dashboard or use):
+#   npm run build && npx @cloudflare/next-on-pages
+# Install: npm i -D @cloudflare/next-on-pages
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://www.kastamonuevnakliyat.com.tr"
+NEXT_PUBLIC_SITE_PHONE = "0850 471 0 606"
+NEXT_PUBLIC_SITE_PHONE_2 = "0501 565 00 37"
+NEXT_PUBLIC_SITE_WHATSAPP = "0501 565 00 37"
+NEXT_PUBLIC_SITE_EMAIL = "info@yalcinkayagrp.com"
+NEXT_PUBLIC_SITE_LEGAL_EMAIL = "hukuk@yalcinkayagrp.com"
+NEXT_PUBLIC_SITE_ADDRESS = "Cebrail mahallesi uzun sokak yalçınkaya nakliyat, 37100 Kastamonu Merkez/Kastamonu, Türkiye"
+NEXT_PUBLIC_SITE_HOURS = "Her gün 24 saat açık"
+NEXT_PUBLIC_SITE_LEGAL_NAME = "Yalçınkaya Nakliye & Taşımacılık"
+NEXT_PUBLIC_SITE_CORPORATE_URL = "https://www.yalcinkayagrp.com"
+
+# Secrets (ADMIN_PASSWORD, SESSION_SECRET, ADMIN_USERNAME) must be set
+# via the Cloudflare dashboard or: wrangler pages secret put <NAME>

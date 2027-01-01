@@ -1,0 +1,33 @@
+# Yalçınkaya Nakliye & Taşımacılık
+
+> Evden eve, şehirler arası, ofis ve parça eşya taşımacılığı. Planlı taşıma, özenli paketleme, zamanında teslimat.
+
+## Hakkında
+Yalçınkaya Nakliye & Taşımacılık, evden eve nakliyat, şehirler arası nakliyat, ofis ve iş yeri taşımacılığı ve parça eşya taşımacılığı hizmetleri sunar. Eşyalarınızı güvenle yeni adresinize ulaştırır.
+
+## İletişim
+- Telefon (santral): 0850 471 0 606
+- Cep / WhatsApp: 0501 565 00 37
+- E-posta: info@yalcinkayagrp.com
+- Adres: Cebrail mahallesi uzun sokak yalçınkaya nakliyat, 37100 Kastamonu Merkez/Kastamonu, Türkiye
+- Çalışma saatleri: Her gün 24 saat açık
+- Kurumsal site: https://www.yalcinkayagrp.com
+
+## Hizmetler
+- /hizmetlerimiz/evden-eve-nakliyat
+- /hizmetlerimiz/sehirler-arasi-nakliyat
+- /hizmetlerimiz/ofis-ve-is-yeri-tasimaciligi
+- /hizmetlerimiz/parca-esya-tasimaciligi
+
+## Sayfalar
+- / (Ana sayfa)
+- /hakkimizda
+- /hizmetlerimiz
+- /tasima-sureci
+- /iletisim
+- /gizlilik
+- /kvkk
+- /cerez-politikasi
+
+## Sitemap
+https://www.kastamonuevnakliyat.com.tr/sitemap.xml
