@@ -1,3 +1,2 @@
-http://kastamonuevnakliyat.com.tr/* https://www.kastamonuevnakliyat.com.tr/:splat 301
-http://www.kastamonuevnakliyat.com.tr/* https://www.kastamonuevnakliyat.com.tr/:splat 301
-https://kastamonuevnakliyat.com.tr/* https://www.kastamonuevnakliyat.com.tr/:splat 301
+# Domain-level redirects (http->https, apex->www) are configured at the registrar/DNS level.
+# Cloudflare Pages only supports relative path redirects here.
